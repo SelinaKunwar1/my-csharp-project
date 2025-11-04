@@ -1,0 +1,41 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]emp/
+
+# Rider and IntelliJ IDEA
+.idea/
+*.sln.iml
+
+# Visual Studio (if you ever open the project there)
+.vs/
+*.user
+*.suo
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear on external drives
+.Spotlight-V100
+.Trashes
+
+# Logs
+*.log
+
+# Backup & package files
+*.bak
+*.tmp
+*.swp
+*.zip
+*.tar
+*.gz
+
+# Dotnet specific
+p
