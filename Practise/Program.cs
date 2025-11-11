@@ -51,11 +51,62 @@ class Program
        int index = Array.IndexOf(myNum, 5);
        Console.WriteLine($"Index of 5 is:{index}");
        
-    }
+       // Create DateTime for your birthdate
+       DateTime birthDate = new DateTime(2004, 5, 15); // Change to your actual birthdate
+       DateTime currentDate = DateTime.Now;
 
+       // Calculate age
+       TimeSpan ageSpan = currentDate - birthDate;
+       int ageInYears = (int)(ageSpan.Days / 365.25);
+
+       // Add 10 days to birthdate
+       DateTime newDate = birthDate.AddDays(10);
+
+       // Display results
+       Console.WriteLine($"Your Birthdate: {birthDate.ToShortDateString()}");
+       Console.WriteLine($"Current Date: {currentDate.ToShortDateString()}");
+       Console.WriteLine($"Your Age: {ageInYears} years");
+       Console.WriteLine($"Birthdate + 10 days: {newDate.ToShortDateString()}");
+       
+       
+       // Create a List of favorite fruits
+       List<string> fruits = new List<string> { "Mango", "Apple", "Banana" };
+
+       // Add and remove fruits
+       fruits.Add("Strawberry");
+       fruits.Remove("Apple");
+
+       Console.WriteLine("My Favorite Fruits:");
+       foreach (string fruit in fruits)
+       {
+           Console.WriteLine($"- {fruit}");
+       }
+
+       // Create a Dictionary with fruit IDs
+       Dictionary<int, string> fruitDict = new Dictionary<int, string>
+       {
+           { 1, "Mango" },
+           { 2, "Banana" },
+           { 3, "Strawberry" }
+       };
+
+       // Add a new fruit entry
+       fruitDict.Add(4, "Grapes");
+
+       Console.WriteLine("\nFruit Dictionary (ID → Name):");
+       foreach (var pair in fruitDict)
+       {
+           Console.WriteLine($"{pair.Key} → {pair.Value}");
+       }
+    
+    }
+    
+    
     //static void Constant()
     //{
       //  const double pi = 3.14;
    // }
+   
+   
    
 }
