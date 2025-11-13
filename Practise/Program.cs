@@ -6,16 +6,29 @@ class Program
     {
          
         string userName = "Selina";
-        int number = 0;
+        int number = 5;
         //double pi  = 3.14159;
+       
+        
+        Console.WriteLine("Error Explanation: You cannot modify a constant because its value is fixed at compile time.");
+
+        Circle circle = new Circle(5);
+        Console.WriteLine($"Radius: {circle.Radius}");
+        Console.WriteLine($"Area: {circle.CalculateArea()}");
+        Console.WriteLine($"Perimeter: {circle.CalculatePerimeter()}");
+        
         bool isPrime = true;
         byte age = 21;
         char gender = 'M';
+        long myLong = 1234567890L;
+        float myFloat = 3.14f;
+        decimal myDecimal = 19.99m;
+        short myShort = 2000;
+        double myDouble = 3.14159;
         
+        // Type conversions
         string str = number.ToString();
         string pi = "3.14";
-        
-        
         double pie  = Convert.ToDouble(pi);
         
         Console.WriteLine(pie);
@@ -24,10 +37,18 @@ class Program
         Console.WriteLine(age);
         Console.WriteLine(isPrime);
         Console.WriteLine(number);
+        Console.WriteLine(myLong);
+        Console.WriteLine(myFloat);
+        Console.WriteLine(myDecimal);
+        Console.WriteLine(myShort);
+        Console.WriteLine(myDouble);
+        Console.WriteLine($"Converted int (5) to string: {number}");
+        Console.WriteLine($"Converted string (\"3.14\") to double: {pie}");
         
        //  Console.WriteLine(userName);
        //  Console.WriteLine(luckyNumber);
        
+      
        Console.WriteLine($"Hello, {userName}! Your number is {number}");
        int[] myNum ={11, 2, 3, 41, 5 };
        Console.WriteLine("My original array");
